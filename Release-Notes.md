@@ -416,4 +416,5 @@
 - **25dd57c** Update request_access.html — _micaelngoma_ (2025-10-18)
 - **6f15452** Update request_access.html — _micaelngoma_ (2025-10-18)
 - **1c352a5** Update dashboard.html — _micaelngoma_ (2025-10-18)
+- **876458a** Update add_licenses.html — _micaelngoma_ (2025-10-18)
 _Automatically updated by GitHub Actions_

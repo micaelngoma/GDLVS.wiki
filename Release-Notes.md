@@ -421,4 +421,5 @@
 - **e61b9c6** Update users.html — _micaelngoma_ (2025-10-18)
 - **24adbeb** Update verification_requests.html — _micaelngoma_ (2025-10-18)
 - **041c039** Update verify.html — _micaelngoma_ (2025-10-18)
+- **b857626** Update request_access.html — _micaelngoma_ (2025-10-18)
 _Automatically updated by GitHub Actions_

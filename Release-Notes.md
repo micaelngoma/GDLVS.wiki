@@ -418,4 +418,5 @@
 - **1c352a5** Update dashboard.html — _micaelngoma_ (2025-10-18)
 - **876458a** Update add_licenses.html — _micaelngoma_ (2025-10-18)
 - **8c5ef9b** Update analytics.html — _micaelngoma_ (2025-10-18)
+- **e61b9c6** Update users.html — _micaelngoma_ (2025-10-18)
 _Automatically updated by GitHub Actions_

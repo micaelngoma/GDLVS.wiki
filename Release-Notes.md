@@ -431,4 +431,5 @@
 - **33f7a4d** Update request_access.html — _micaelngoma_ (2025-10-19)
 - **f2df57a** Update request_access.html — _micaelngoma_ (2025-10-19)
 - **ffdda4b** Create en.html — _micaelngoma_ (2025-10-19)
+- **c202679** Create fr.html — _micaelngoma_ (2025-10-19)
 _Automatically updated by GitHub Actions_

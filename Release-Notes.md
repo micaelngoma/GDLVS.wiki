@@ -451,4 +451,5 @@
 - **d73ce22** Update dashboard.html — _micaelngoma_ (2025-10-20)
 - **523cca0** Update index.html — _micaelngoma_ (2025-10-21)
 - **e04736e** Update users.html — _micaelngoma_ (2025-10-21)
+- **95197e4** Update request_access.html — _micaelngoma_ (2025-10-21)
 _Automatically updated by GitHub Actions_

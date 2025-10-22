@@ -467,4 +467,5 @@
 - **35c1451** Create create-user.html — _micaelngoma_ (2025-10-22)
 - **fbe4ee4** Update dashboard.html — _micaelngoma_ (2025-10-22)
 - **ab8dc55** Update create-user.html — _micaelngoma_ (2025-10-22)
+- **97a6837** Delete create-user.html — _micaelngoma_ (2025-10-22)
 _Automatically updated by GitHub Actions_
